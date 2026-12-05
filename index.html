@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Didi Tours and Travel | Uganda Gorilla Trekking &amp; Wildlife Safaris</title>
+  <meta name="description" content="Explore Uganda with Didi Tours and Travel. Tailor-made Bwindi gorilla trekking, Murchison Falls Big Five safaris, Nile boat cruises, and Kibale chimpanzee tracking.">
+  <meta name="keywords" content="Didi Tours and Travel, Uganda safaris, gorilla trekking Bwindi, chimpanzee tracking Kibale, Murchison Falls safari, Kampala tour operator">
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin="">
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #143627;
+      --primary-mid: #1f4e39;
+      --accent: #d97706;
+      --accent-hover: #b45309;
+      --sand: #f7f5f0;
+      --white: #ffffff;
+      --text-dark: #18221d;
+      --text-muted: #526058;
+      --border: #e2e6e3;
+      --whatsapp: #25d366;
+      --shadow-sm: 0 4px 14px rgba(20, 54, 39, 0.06);
+      --shadow-md: 0 12px 30px rgba(20, 54, 39, 0.12);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--text-dark);
+      background: var(--white);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Navigation */
+    header {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 900;
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+    }
+    .logo-badge {
+      background: var(--primary);
+      color: var(--white);
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+      font-weight: 800;
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.75rem;
+      align-items: center;
+    }
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    .btn-whatsapp-nav {
+      background: var(--whatsapp);
+      color: var(--white) !important;
+      padding: 0.6rem 1.15rem;
+      border-radius: 8px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.28);
+    }
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.45rem 0.65rem;
+      font-size: 1.35rem;
+      color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* Mobile Navigation Drawer */
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.25rem 1.5rem;
+      gap: 0.9rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-weight: 600;
+      padding: 0.4rem 0;
+      border-bottom: 1px solid #f1f5f2;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 82vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--white);
+      padding: 5rem 1.25rem 6.5rem;
+      background-color: var(--primary);
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(12, 34, 24, 0.58) 0%, rgba(12, 34, 24, 0.78) 100%);
+      z-index: 1;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(6px);
+      padding: 0.4rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3.4rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.15rem;
+    }
+    .hero p {
+      font-size: clamp(1rem, 1.8vw, 1.22rem);
+      color: #e6ece8;
+      max-width: 650px;
+      margin: 0 auto 2rem;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--white);
+      padding: 0.9rem 1.85rem;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      transition: transform 0.2s, background 0.2s;
+      display: inline-block;
+    }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-2px); }
+    .btn-outline {
+      border: 2px solid rgba(255, 255, 255, 0.85);
+      color: var(--white);
+      padding: 0.85rem 1.8rem;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      transition: background 0.2s;
+    }
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.14); }
+
+    /* Trust Bar */
+    .trust-wrapper {
+      max-width: 1140px;
+      margin: -3rem auto 0;
+      padding: 0 1.25rem;
+      position: relative;
+      z-index: 10;
+    }
+    .trust-bar {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 1.5rem;
+      gap: 1.25rem;
+    }
+    .trust-item { text-align: center; padding: 0.25rem 0.5rem; }
+    .trust-item strong {
+      display: block;
+      color: var(--primary);
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 0.2rem;
+    }
+    .trust-item span { font-size: 0.85rem; color: var(--text-muted); }
+
+    /* General Sections */
+    section { padding: 5rem 1.25rem; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-header { text-align: center; max-width: 700px; margin: 0 auto 3.25rem; }
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+    .section-title {
+      font-size: clamp(1.7rem, 3vw, 2.4rem);
+      color: var(--primary);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+    .section-subtitle { color: var(--text-muted); font-size: 1.02rem; }
+
+    /* Safari Packages Grid */
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+    .card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+    .card-img-wrap {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #dce5df;
+    }
+    .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .card:hover .card-img-wrap img { transform: scale(1.05); }
+    .card-pill {
+      position: absolute;
+      top: 0.9rem;
+      left: 0.9rem;
+      background: var(--primary);
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.3rem 0.75rem;
+      border-radius: 50px;
+    }
+    .card-pill.gold { background: var(--accent); }
+    .card-body {
+      padding: 1.6rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px dashed var(--border);
+    }
+    .duration-tag {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: var(--sand);
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+    }
+    .price-tag {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .price-tag span {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .card h3 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      font-weight: 800;
+      margin-bottom: 0.6rem;
+      line-height: 1.3;
+    }
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 1rem;
+      flex: 1;
+    }
+    .card-highlights {
+      list-style: none;
+      border-top: 1px solid var(--border);
+      padding-top: 0.85rem;
+      margin-bottom: 1.25rem;
+      font-size: 0.85rem;
+      color: var(--text-dark);
+    }
+    .card-highlights li { margin-bottom: 0.35rem; }
+
+    .card-btn {
+      display: block;
+      text-align: center;
+      background: var(--primary);
+      color: var(--white);
+      font-weight: 700;
+      padding: 0.8rem;
+      border-radius: 8px;
+      margin-top: auto;
+      transition: background 0.2s;
+    }
+    .card-btn:hover { background: var(--accent); }
+
+    .pricing-footnote {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 2rem;
+    }
+
+    /* Split Feature Section */
+    .bg-sand { background: var(--sand); }
+    .split-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .split-image {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 4 / 3;
+      background: #dce5df;
+    }
+    .split-image img { width: 100%; height: 100%; object-fit: cover; }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      margin-top: 1.75rem;
+    }
+    .feature-card {
+      background: var(--white);
+      padding: 1.35rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .feature-card h4 {
+      color: var(--primary);
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+    .feature-card p { font-size: 0.88rem; color: var(--text-muted); }
+
+    /* Destinations Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+    }
+    .gallery-card {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      background: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+    .gallery-card:hover img { transform: scale(1.07); }
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 45%, rgba(12, 34, 24, 0.88) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 1.25rem;
+      color: var(--white);
+    }
+    .gallery-overlay h4 { font-size: 1.1rem; font-weight: 800; }
+    .gallery-overlay span { font-size: 0.82rem; color: #dce5df; }
+
+    /* Contact & Quote Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+    .contact-box {
+      background: var(--primary);
+      color: var(--white);
+      padding: 2.25rem;
+      border-radius: var(--radius);
+    }
+    .contact-box h3 { font-size: 1.5rem; margin-bottom: 0.75rem; }
+    .contact-box p { color: #d6e2dc; margin-bottom: 1.5rem; font-size: 0.95rem; }
+    .contact-list { list-style: none; margin-bottom: 1.75rem; }
+    .contact-list li {
+      margin-bottom: 0.9rem;
+      font-size: 0.95rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .quote-form {
+      background: var(--white);
+      padding: 2.25rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .form-group { margin-bottom: 1.1rem; }
+    label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.88rem;
+      margin-bottom: 0.4rem;
+      color: var(--primary);
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.8rem 0.95rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: border-color 0.2s;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+    .btn-submit {
+      width: 100%;
+      background: var(--whatsapp);
+      color: var(--white);
+      border: none;
+      padding: 0.95rem;
+      border-radius: 9px;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+    .btn-submit:hover { opacity: 0.92; }
+
+    /* Footer & Floating Mobile WhatsApp */
+    footer {
+      background: #0e261b;
+      color: #cbd5d0;
+      padding: 3rem 1.25rem;
+      text-align: center;
+      font-size: 0.92rem;
+    }
+    footer strong { color: var(--white); }
+    .floating-wa {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      background: var(--whatsapp);
+      color: var(--white);
+      padding: 0.8rem 1.2rem;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+      z-index: 950;
+    }
+
+    /* Built-in Visual Photo, Price & Contact Customizer */
+    .edit-launcher {
+      position: fixed;
+      bottom: 1.25rem;
+      left: 1.25rem;
+      background: var(--primary);
+      color: var(--white);
+      border: 2px solid var(--accent);
+      padding: 0.78rem 1.15rem;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+      z-index: 960;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    body[data-published="true"] .edit-launcher { display: none; }
+    body[data-published="true"].edit-unlocked .edit-launcher { display: flex; }
+
+    .editor-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 24, 18, 0.6);
+      backdrop-filter: blur(3px);
+      z-index: 1100;
+    }
+    .editor-backdrop.open { display: block; }
+
+    .editor-drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: min(440px, 100vw);
+      background: var(--white);
+      z-index: 1200;
+      transform: translateX(-105%);
+      transition: transform 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 8px 0 30px rgba(0, 0, 0, 0.25);
+    }
+    .editor-drawer.open { transform: translateX(0); }
+
+    .editor-head {
+      background: var(--primary);
+      color: var(--white);
+      padding: 1.15rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .editor-head h3 { font-size: 1.1rem; font-weight: 800; }
+    .editor-close {
+      background: rgba(255,255,255,0.15);
+      border: none;
+      color: var(--white);
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+    .editor-body {
+      padding: 1.15rem;
+      overflow-y: auto;
+      flex: 1;
+      background: #f8faf9;
+    }
+    .editor-note {
+      background: #fef3c7;
+      color: #78350f;
+      padding: 0.75rem 0.9rem;
+      border-radius: 9px;
+      font-size: 0.82rem;
+      margin-bottom: 1rem;
+      line-height: 1.45;
+    }
+    .slot-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem;
+      margin-bottom: 0.85rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    }
+    .slot-top {
+      display: flex;
+      gap: 0.8rem;
+      align-items: center;
+      margin-bottom: 0.65rem;
+    }
+    .slot-thumb {
+      width: 68px;
+      height: 50px;
+      border-radius: 6px;
+      object-fit: cover;
+      background: #e2e8f0;
+      flex-shrink: 0;
+    }
+    .slot-info strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--primary);
+    }
+    .slot-info span {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+    .slot-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+    .file-btn {
+      display: block;
+      text-align: center;
+      background: var(--primary);
+      color: var(--white);
+      padding: 0.52rem 0.75rem;
+      border-radius: 7px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .file-btn input { display: none; }
+    .url-input {
+      padding: 0.48rem 0.65rem;
+      font-size: 0.8rem;
+      border-radius: 6px;
+    }
+    .editor-foot {
+      padding: 1rem 1.25rem;
+      background: var(--white);
+      border-top: 1px solid var(--border);
+    }
+    .btn-download-site {
+      width: 100%;
+      background: var(--accent);
+      color: var(--white);
+      border: none;
+      padding: 0.88rem;
+      border-radius: 9px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    .btn-download-site:hover { background: var(--accent-hover); }
+
+    /* Tablet & Laptop Breakpoints */
+    @media (max-width: 992px) {
+      .packages-grid { grid-template-columns: repeat(2, 1fr); }
+      .split-layout { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+
+    /* Mobile Phone Breakpoint */
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .menu-toggle { display: block; }
+      .hero { min-height: 72vh; padding: 4rem 1.25rem 5.5rem; }
+      .trust-bar { grid-template-columns: repeat(2, 1fr); padding: 1.15rem; }
+      section { padding: 3.75rem 1.25rem; }
+      .packages-grid { grid-template-columns: 1fr; }
+      .features-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 0.85rem; }
+      .gallery-card { aspect-ratio: 4 / 5; }
+      .form-row { grid-template-columns: 1fr; }
+      .contact-box, .quote-form { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body data-wa-number="256700000000" data-published="true">
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-badge">DT</span>
+        <span>Didi Tours and Travel</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#packages">Safari Packages</a>
+        <a href="#why-us">Why Choose Us</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#contact">Plan Your Trip</a>
+        <a href="https://wa.me." target="_blank" rel="noopener noreferrer" class="btn-whatsapp-nav" data-wa-link="">WhatsApp Us</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle Menu" onclick="toggleMenu()">☰</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#packages" onclick="toggleMenu()">Safari Packages</a>
+      <a href="#why-us" onclick="toggleMenu()">Why Choose Us</a>
+      <a href="#destinations" onclick="toggleMenu()">Destinations</a>
+      <a href="#contact" onclick="toggleMenu()">Plan Your Trip</a>
+      <a href="https://wa.me." target="_blank" rel="noopener noreferrer" style="color: #16a34a;" data-wa-link="">Chat on WhatsApp</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img id="img-hero" class="hero-bg" src="https://media.istockphoto.com/id/617886480/photo/ocelot.jpg?s=1024x1024&amp;w=is&amp;k=20&amp;c=JcNMpG0THFEMEDM6EFq-eyN4T9KeldNONJLLMnKJakY=" alt="Uganda Safari Landscape" data-label="Hero Banner Photo" data-slot-name="1. Main Hero Banner" onerror="applyFallback(this)">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">Kampala Based • Tailor-Made Uganda Safaris</span>
+      <h1>Gorillas, Chimps &amp; the Big Five: Explore the Pearl of Africa</h1>
+      <p>Experience unforgettable private wildlife safaris across Uganda's misty rainforests, roaring waterfalls, and golden savannahs with certified local guides.</p>
+      <div class="hero-buttons">
+        <a href="#packages" class="btn-primary">Explore Safari Packages</a>
+        <a href="#contact" class="btn-outline">Request a Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-wrapper">
+    <div class="trust-bar">
+      <div class="trust-item">
+        <strong>Official UWA Permits</strong>
+        <span>Secured early with zero stress</span>
+      </div>
+      <div class="trust-item">
+        <strong>Private 4x4 Cruisers</strong>
+        <span>Pop-up roofs for clear photography</span>
+      </div>
+      <div class="trust-item">
+        <strong>Vetted Eco-Lodges</strong>
+        <span>Handpicked comfort &amp; scenic views</span>
+      </div>
+      <div class="trust-item">
+        <strong>24/7 Local Support</strong>
+        <span>Dedicated team in Kampala</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="packages">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Curated Itineraries</span>
+        <h2 class="section-title">Our Bestselling Safari Experiences</h2>
+        <p class="section-subtitle">Every itinerary can be customized to match your travel dates, group size, and preferred lodge comfort level.</p>
+      </div>
+
+      <div class="packages-grid">
+        <!-- Package 1 -->
+        <article class="card">
+          <div class="card-img-wrap">
+            <img id="img-gorilla" src="https://images.unsplash.com/photo-1581252789066-5110779bda1b?q=80&amp;w=435&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="Mountain Gorilla Trekking in Bwindi Impenetrable Forest" data-label="Bwindi Gorilla Trekking" data-slot-name="2. Package 1: Gorilla Trekking" onerror="applyFallback(this)">
+            <span class="card-pill gold">Most Popular</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta-row">
+              <span class="duration-tag">3 Days / 2 Nights</span>
+              <div class="price-tag">From <strong id="disp-price-gorilla">$1,350</strong> <span>/ person</span></div>
+            </div>
+            <h3>Mountain Gorilla Trekking in Bwindi</h3>
+            <p>Journey into Bwindi Impenetrable Forest for a life-changing encounter. Spend a magical hour observing wild mountain gorilla families alongside certified UWA rangers.</p>
+            <ul class="card-highlights">
+              <li>✓ Official $800 Bwindi Gorilla Permit Included</li>
+              <li>✓ Private 4x4 Land Cruiser &amp; English Guide</li>
+              <li>✓ 2 Nights Full-Board Forest Lodge Stay</li>
+            </ul>
+            <a href="#contact" class="card-btn" onclick="selectPackage('3-Day Mountain Gorilla Trekking in Bwindi')">Book or Customize This Safari →</a>
+          </div>
+        </article>
+
+        <!-- Package 2 -->
+        <article class="card">
+          <div class="card-img-wrap">
+            <img id="img-bigfive" src="https://media.istockphoto.com/id/1161041529/photo/famous-murchison-falls-at-nile-river-uganda.webp?a=1&amp;b=1&amp;s=612x612&amp;w=0&amp;k=20&amp;c=TGWneP8zBFvHEzQZoHqnLd669yPR06kPA55MiV_TYxA=" alt="Big Five Game Drives and Nile Boat Safaris" data-label="Murchison Falls &amp; Big Five" data-slot-name="3. Package 2: Big Five &amp; Nile" onerror="applyFallback(this)">
+            <span class="card-pill">Savannah &amp; River</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta-row">
+              <span class="duration-tag">3 Days / 2 Nights</span>
+              <div class="price-tag">From <strong id="disp-price-bigfive">$680</strong> <span>/ person</span></div>
+            </div>
+            <h3>Big Five Game Drives &amp; Nile Boat Safaris</h3>
+            <p>Spot lions, elephants, leopards, buffaloes, and rhinos across Murchison Falls National Park, paired with a scenic boat cruise along the Victoria Nile.</p>
+            <ul class="card-highlights">
+              <li>✓ Ziwa Rhino Sanctuary On-Foot Tracking</li>
+              <li>✓ Morning Savannah Game Drive &amp; Nile Cruise</li>
+              <li>✓ 2 Nights Full-Board Safari Lodge Stay</li>
+            </ul>
+            <a href="#contact" class="card-btn" onclick="selectPackage('3-Day Big Five Game Drives &amp; Nile Boat Safaris')">Book or Customize This Safari →</a>
+          </div>
+        </article>
+
+        <!-- Package 3 -->
+        <article class="card">
+          <div class="card-img-wrap">
+            <img id="img-chimp" src="https://images.unsplash.com/photo-1742328114654-1d0f86a73bdf?w=500&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="Chimpanzee Tracking in Kibale Forest" data-label="Kibale Chimp Tracking" data-slot-name="4. Package 3: Chimp Tracking" onerror="applyFallback(this)">
+            <span class="card-pill">Primate Capital</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta-row">
+              <span class="duration-tag">3 Days / 2 Nights</span>
+              <div class="price-tag">From <strong id="disp-price-chimp">$740</strong> <span>/ person</span></div>
+            </div>
+            <h3>Chimpanzee Tracking in Kibale Forest</h3>
+            <p>Walk beneath the towering rainforest canopy of Kibale National Park to watch playful, habituated chimpanzee troops swing through the trees and interact in the wild.</p>
+            <ul class="card-highlights">
+              <li>✓ Official $250 Kibale Chimpanzee Permit</li>
+              <li>✓ Bigodi Wetland Sanctuary Guided Walk</li>
+              <li>✓ 2 Nights Full-Board Rainforest Lodge Stay</li>
+            </ul>
+            <a href="#contact" class="card-btn" onclick="selectPackage('3-Day Chimpanzee Tracking in Kibale Forest')">Book or Customize This Safari →</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="pricing-footnote">* Starting rates are per person based on 2 travelers sharing mid-range accommodation. Solo, group, budget, and luxury quotes available upon request.</p>
+    </div>
+  </section>
+
+  <section id="why-us" class="bg-sand">
+    <div class="container">
+      <div class="split-layout">
+        <div class="split-image">
+          <img id="img-fleet" src="https://plus.unsplash.com/premium_photo-1661887943256-ccfa487d0dff?w=500&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="4x4 Safari Land Cruiser on Uganda Savannah" data-label="4x4 Safari Fleet &amp; Local Guides" data-slot-name="5. Why Us: Safari Vehicle / Team" onerror="applyFallback(this)">
+        </div>
+        <div>
+          <span class="eyebrow">Why Didi Tours and Travel</span>
+          <h2 class="section-title">Local Expertise With Transparent Pricing</h2>
+          <p class="section-subtitle">Official Uganda Wildlife Authority permits sell out months ahead. We handle every permit, lodge booking, and transfer upfront with zero hidden markups.</p>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <h4>Early Permit Reservation</h4>
+              <p>We lock in your Bwindi gorilla and Kibale chimp permits immediately upon booking.</p>
+            </div>
+            <div class="feature-card">
+              <h4>Custom 4x4 Fleet</h4>
+              <p>Extended Land Cruisers with pop-up roofs, charging ports, and window seats for everyone.</p>
+            </div>
+            <div class="feature-card">
+              <h4>Handpicked Lodges</h4>
+              <p>From boutique eco-camps to luxury safari lodges vetted for safety and hospitality.</p>
+            </div>
+            <div class="feature-card">
+              <h4>Entebbe VIP Transfers</h4>
+              <p>Seamless airport meet-and-greet pickups and drop-offs timed to your flight schedule.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="destinations">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Where We Go</span>
+        <h2 class="section-title">Iconic Uganda Safari Parks</h2>
+        <p class="section-subtitle">Combine two or more national parks into one seamless overland or fly-in safari circuit.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <img id="img-bwindi" src="https://images.unsplash.com/photo-1614528767034-70de9fe166e0?w=500&amp;auto=format&amp;fit=crop&amp;q=60&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="Bwindi Impenetrable Forest" data-label="Bwindi Forest" data-slot-name="6. Park Gallery: Bwindi" onerror="applyFallback(this)">
+          <div class="gallery-overlay">
+            <h4>Bwindi Forest</h4>
+            <span>UNESCO Mountain Gorilla Sanctuary</span>
+          </div>
+        </div>
+        <div class="gallery-card">
+          <img id="img-murchison" src="https://media.istockphoto.com/id/2304236077/photo/african-elephant-uganda.webp?a=1&amp;b=1&amp;s=612x612&amp;w=0&amp;k=20&amp;c=8WqeQH7wny_mnzJdcQZlwSgEmxKwtKPm7tyFENj75Kw=" alt="Murchison Falls National Park" data-label="Murchison Falls" data-slot-name="7. Park Gallery: Murchison Falls" onerror="applyFallback(this)">
+          <div class="gallery-overlay">
+            <h4>Murchison Falls</h4>
+            <span>World's Most Powerful Waterfall &amp; Big Five</span>
+          </div>
+        </div>
+        <div class="gallery-card">
+          <img id="img-queen" src="https://media.istockphoto.com/id/2281849084/photo/a-bloat-of-hippos-in-the-river-flowing-through-kyambura-gorge-in-queen-elizabeth-national.jpg?s=1024x1024&amp;w=is&amp;k=20&amp;c=arfKUzhbVihl8fjK_7LjyT3SOlmMLKaZDKbxcbg80EU=" alt="Queen Elizabeth National Park" data-label="Queen Elizabeth Park" data-slot-name="8. Park Gallery: Queen Elizabeth" onerror="applyFallback(this)">
+          <div class="gallery-overlay">
+            <h4>Queen Elizabeth</h4>
+            <span>Tree-Climbing Lions &amp; Kazinga Channel</span>
+          </div>
+        </div>
+        <div class="gallery-card">
+          <img id="img-kibale" src="https://media.istockphoto.com/id/2265705832/photo/chimpanzee-chimpanzees-pan-troglodytes-primate-great-ape-ape-monkey-wildlife-feeding-eating.webp?a=1&amp;b=1&amp;s=612x612&amp;w=0&amp;k=20&amp;c=ieTDs90dbd6f-kCK_HnuHwHg_MpkuMLH4siVKfgK3qo=" alt="Kibale National Park" data-label="Kibale National Park" data-slot-name="9. Park Gallery: Kibale Forest" onerror="applyFallback(this)">
+          <div class="gallery-overlay">
+            <h4>Kibale Forest</h4>
+            <span>1,500+ Wild Chimpanzees &amp; Crater Lakes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="bg-sand">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Start Planning</span>
+        <h2 class="section-title">Request Your Custom Safari Quote</h2>
+        <p class="section-subtitle">Share your travel month and preferred parks, and our Kampala safari specialists will send a tailored itinerary.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-box">
+          <h3>Didi Tours and Travel</h3>
+          <p>Speak directly with our local travel planners in Uganda for fast answers on permit availability and seasonal rates.</p>
+          <ul class="contact-list">
+            <li><strong>WhatsApp / Call:</strong> <span id="disp-phone">+256 700 000 000</span></li>
+            <li><strong>Email:</strong> <span id="disp-email">info@diditoursandtravel.com</span></li>
+            <li><strong>Office:</strong> <span id="disp-office">Kampala, Uganda</span></li>
+          </ul>
+          <a href="https://wa.me." target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:100%; text-align:center;" data-wa-link="">Chat Directly on WhatsApp</a>
+        </div>
+
+        <form class="quote-form" onsubmit="sendToWhatsApp(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" required="" placeholder="e.g. Sarah Johnson">
+            </div>
+            <div class="form-group">
+              <label for="travelers">Number of Travelers</label>
+              <input type="text" id="travelers" required="" placeholder="e.g. 2 Adults">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="package">Safari Experience</label>
+            <select id="package">
+              <option value="3-Day Mountain Gorilla Trekking in Bwindi">3-Day Mountain Gorilla Trekking in Bwindi</option>
+              <option value="3-Day Big Five Game Drives &amp; Nile Boat Safaris">3-Day Big Five Game Drives &amp; Nile Boat Safaris</option>
+              <option value="3-Day Chimpanzee Tracking in Kibale Forest">3-Day Chimpanzee Tracking in Kibale Forest</option>
+              <option value="Custom Multi-Park Uganda Safari">Custom Multi-Park Uganda Safari</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="details">Preferred Travel Dates &amp; Notes</label>
+            <textarea id="details" rows="3" placeholder="Tell us your estimated travel month, budget tier, or special requests..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Safari Inquiry via WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Didi Tours and Travel</strong> • <span id="disp-footer-office">Kampala, Uganda</span></p>
+    <p style="margin-top:0.4rem;">© 2026 Didi Tours and Travel. All rights reserved.</p>
+  </footer>
+
+  <a href="https://wa.me." target="_blank" rel="noopener noreferrer" class="floating-wa" data-wa-link="">WhatsApp Us</a>
+
+  <!-- Built-in Photo, Price & Contact Customizer -->
+  <button class="edit-launcher" onclick="openEditor()">📷 Edit Photos, Prices &amp; Info</button>
+  <div class="editor-backdrop" id="editorBackdrop" onclick="closeEditor()"></div>
+  <aside class="editor-drawer" id="editorDrawer">
+    <div class="editor-head">
+      <h3>Customize Website</h3>
+      <button class="editor-close" onclick="closeEditor()">×</button>
+    </div>
+    <div class="editor-body">
+      <div class="editor-note">
+        Update your contact info, starting package prices, and photos below. Click <strong>Save &amp; Download Website</strong> at the bottom to download your finished <code>index.html</code> file.
+      </div>
+
+      <div class="slot-card">
+        <div class="slot-info" style="margin-bottom:0.5rem;">
+          <strong>Business Contact Details</strong>
+          <span>Updates your WhatsApp buttons and footer automatically</span>
+        </div>
+        <div class="slot-actions">
+          <input class="url-input" type="tel" id="edit-wa" placeholder="WhatsApp Number (e.g. 256772123456 or 0772123456)" oninput="updateContact()">
+          <input class="url-input" type="text" id="edit-phone" placeholder="Display Phone (e.g. +256 772 123 456)" oninput="updateContact()">
+          <input class="url-input" type="email" id="edit-email" placeholder="Email (e.g. info@diditours.com)" oninput="updateContact()">
+          <input class="url-input" type="text" id="edit-office" placeholder="Office Address (e.g. Plot 12, Kampala Road)" oninput="updateContact()">
+        </div>
+      </div>
+
+      <div class="slot-card">
+        <div class="slot-info" style="margin-bottom:0.5rem;">
+          <strong>Package Starting Prices (Per Person)</strong>
+          <span>Customize the starting price shown on each card</span>
+        </div>
+        <div class="slot-actions">
+          <input class="url-input" type="text" id="edit-price-gorilla" placeholder="Gorilla Safari Price (default: $1,350)" oninput="updatePrices()">
+          <input class="url-input" type="text" id="edit-price-bigfive" placeholder="Big Five Safari Price (default: $680)" oninput="updatePrices()">
+          <input class="url-input" type="text" id="edit-price-chimp" placeholder="Chimp Safari Price (default: $740)" oninput="updatePrices()">
+        </div>
+      </div>
+
+      <div id="photoSlotsContainer"></div>
+    </div>
+    <div class="editor-foot">
+      <button class="btn-download-site" onclick="downloadUpdatedSite()">Save &amp; Download Website (index.html)</button>
+    </div>
+  </aside>
+
+  <script>
+    const imageIds = [
+      'img-hero',
+      'img-gorilla',
+      'img-bigfive',
+      'img-chimp',
+      'img-fleet',
+      'img-bwindi',
+      'img-murchison',
+      'img-queen',
+      'img-kibale'
+    ];
+
+    const defaultWaGreeting = encodeURIComponent('Hello Didi Tours and Travel, I would like to plan a Uganda safari.');
+
+    function normalizeWaNumber(raw) {
+      let digits = (raw || '').replace(/\D/g, '');
+      if (digits.startsWith('0') && digits.length === 10) {
+        digits = '256' + digits.slice(1);
+      }
+      return digits;
+    }
+
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+
+    function selectPackage(pkgName) {
+      const select = document.getElementById('package');
+      if (select) select.value = pkgName;
+    }
+
+    function applyFallback(img) {
+      const label = encodeURIComponent(img.getAttribute('data-label') || 'Uganda Safari');
+      img.onerror = null;
+      img.src = `data:image/svg+xml;utf8,<svg xmlns="http://w3.org" width="800" height="500" viewBox="0 0 800 500"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="%23143627"/><stop offset="100%" stop-color="%232d6a4f"/></linearGradient></defs><rect width="800" height="500" fill="url(%23g)"/><text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="%23ffffff" font-family="sans-serif" font-size="28" font-weight="bold">${label}</text><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" fill="%23d97706" font-family="sans-serif" font-size="16">Click "Edit Photos, Prices &amp; Info" to add photo</text></svg>`;
+    }
+
+    function buildEditorSlots() {
+      const container = document.getElementById('photoSlotsContainer');
+      container.innerHTML = '';
+      imageIds.forEach((id) => {
+        const img = document.getElementById(id);
+        if (!img) return;
+        const title = img.getAttribute('data-slot-name') || id;
+        const card = document.createElement('div');
+        card.className = 'slot-card';
+        card.innerHTML = `
+          <div class="slot-top">
+            <img class="slot-thumb" id="thumb-${id}" src="${img.src}" alt="${title}" />
+            <div class="slot-info">
+              <strong>${title}</strong>
+              <span>Upload from device or paste image link</span>
+            </div>
+          </div>
+          <div class="slot-actions">
+            <label class="file-btn">
+              Choose Photo From Phone / Laptop
+              <input type="file" accept="image/*" onchange="handleFileUpload(event, '${id}')" />
+            </label>
+            <input class="url-input" type="url" placeholder="Or paste direct image URL (https://...)" oninput="handleUrlChange(this.value, '${id}')" />
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function openEditor() {
+      buildEditorSlots();
+      document.getElementById('editorDrawer').classList.add('open');
+      document.getElementById('editorBackdrop').classList.add('open');
+    }
+
+    function closeEditor() {
+      document.getElementById('editorDrawer').classList.remove('open');
+      document.getElementById('editorBackdrop').classList.remove('open');
+    }
+
+    function handleFileUpload(event, targetId) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const tempImg = new Image();
+        tempImg.onload = function() {
+          const maxWidth = targetId === 'img-hero' ? 1400 : 900;
+          let w = tempImg.width;
+          let h = tempImg.height;
+          if (w > maxWidth) {
+            h = Math.round((h * maxWidth) / w);
+            w = maxWidth;
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = w;
+          canvas.height = h;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(tempImg, 0, 0, w, h);
+          const compressedDataUrl = canvas.toDataURL('image/jpeg', 0.82);
+
+          const targetImg = document.getElementById(targetId);
+          const thumbImg = document.getElementById('thumb-' + targetId);
+          if (targetImg) targetImg.src = compressedDataUrl;
+          if (thumbImg) thumbImg.src = compressedDataUrl;
+        };
+        tempImg.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handleUrlChange(url, targetId) {
+      if (!url || !url.trim()) return;
+      const targetImg = document.getElementById(targetId);
+      const thumbImg = document.getElementById('thumb-' + targetId);
+      if (targetImg) targetImg.src = url.trim();
+      if (thumbImg) thumbImg.src = url.trim();
+    }
+
+    function updateContact() {
+      const wa = normalizeWaNumber(document.getElementById('edit-wa').value);
+      const phone = document.getElementById('edit-phone').value;
+      const email = document.getElementById('edit-email').value;
+      const office = document.getElementById('edit-office').value;
+
+      if (wa) {
+        document.querySelectorAll('[data-wa-link]').forEach(el => {
+          el.href = `https://wa.me{wa}?text=${defaultWaGreeting}`;
+        });
+        document.body.setAttribute('data-wa-number', wa);
+      }
+      if (phone) document.getElementById('disp-phone').textContent = phone;
+      if (email) document.getElementById('disp-email').textContent = email;
+      if (office) {
+        document.getElementById('disp-office').textContent = office;
+        document.getElementById('disp-footer-office').textContent = office;
+      }
+    }
+
+    function updatePrices() {
+      const pGorilla = document.getElementById('edit-price-gorilla').value.trim();
+      const pBigFive = document.getElementById('edit-price-bigfive').value.trim();
+      const pChimp = document.getElementById('edit-price-chimp').value.trim();
+
+      if (pGorilla) document.getElementById('disp-price-gorilla').textContent = pGorilla;
+      if (pBigFive) document.getElementById('disp-price-bigfive').textContent = pBigFive;
+      if (pChimp) document.getElementById('disp-price-chimp').textContent = pChimp;
+    }
+
+    function sendToWhatsApp(event) {
+      event.preventDefault();
+      const wa = normalizeWaNumber(document.body.getAttribute('data-wa-number')) || '256700000000';
+      const name = document.getElementById('name').value;
+      const travelers = document.getElementById('travelers').value;
+      const pkg = document.getElementById('package').value;
+      const details = document.getElementById('details').value;
+      const message = `Hello Didi Tours and Travel! My name is ${name} (${travelers}). I would like a quote for: ${pkg}. Details: ${details}`;
+      window.open(`https://wa.me{wa}?text=${encodeURIComponent(message)}`, '_blank');
+    }
+
+    function downloadUpdatedSite() {
+      closeEditor();
+      document.getElementById('photoSlotsContainer').innerHTML = '';
+      document.body.setAttribute('data-published', 'true');
+      document.body.classList.remove('edit-unlocked');
+
+      const fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = 'index.html';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+
+      document.body.removeAttribute('data-published');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      imageIds.forEach((id) => {
+        const img = document.getElementById(id);
+        if (img && (!img.getAttribute('src') || img.getAttribute('src') === '')) {
+          applyFallback(img);
+        }
+      });
+      if (window.location.search.includes('edit=true')) {
+        document.body.classList.add('edit-unlocked');
+      }
+    });
+  </script>
+
+
+
+</body></html>
