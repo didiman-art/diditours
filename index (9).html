@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Didi Tours and Travel | Uganda Gorilla Trekking & Wildlife Safaris</title>
+    <style>
+        :root {
+            --primary: #1e3a1e;
+            --primary-dark: #122412;
+            --accent: #F59E0B;
+            --accent-hover: #D97706;
+            --text-dark: #1f2937;
+            --text-light: #4b5563;
+            --bg-light: #f9fafb;
+            --white: #ffffff;
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            font-size: 16px;
+            overflow-x: hidden;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 14px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.25rem;
+        }
+
+        .logo-icon {
+            font-size: 1.5rem;
+        }
+
+        .main-navigation {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 24px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-whatsapp {
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+            box-shadow: 0 2px 5px rgba(37,211,102,0.2);
+        }
+
+        .nav-whatsapp:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 10px rgba(37,211,102,0.3);
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+            z-index: 1001;
+        }
+
+        .menu-toggle span {
+            width: 24px;
+            height: 2.5px;
+            background-color: var(--primary);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background: linear-gradient(rgba(18, 36, 18, 0.45), rgba(18, 36, 18, 0.75)), url('https://media.istockphoto.com/id/617886480/photo/ocelot.jpg?s=1024x1024&w=is&k=20&c=JcNMpG0THFEMEDM6EFq-eyN4T9KeldNONJLLMnKJakY=') no-repeat center center/cover;
+            padding: 100px 20px 120px;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            max-width: 850px;
+            margin: 0 auto 20px;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 650px;
+            margin: 0 auto 35px;
+            opacity: 0.95;
+            font-weight: 400;
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--primary-dark);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--white);
+            color: var(--primary-dark);
+        }
+
+        /* Trust/Features Badges */
+        .features-grid {
+            max-width: 1200px;
+            margin: -40px auto 60px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 24px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-lg);
+            border-top: 4px solid var(--accent);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .feature-icon {
+            font-size: 1.8rem;
+            background: #fef3c7;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50px;
+        }
+
+        .feature-card h4 {
+            font-size: 1.05rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .feature-card p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            line-height: 1.4;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px 80px;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 50px;
+        }
+
+        .section-header h2 {
+            font-size: 2.25rem;
+            color: var(--primary);
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .section-header p {
+            color: var(--text-light);
+            font-size: 1.05rem;
+        }
+
+        /* Safari Packages Grid */
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .package-card {
+            background: var(--white);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+            border: 1px solid #edf2f7;
+        }
+
+        .package-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .package-img-container {
+            position: relative;
+            padding-top: 56.25%; /* 16:9 Aspect Ratio */
+            overflow: hidden;
+            background: #e5e7eb;
+        }
+
+        .package-img-container img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .package-card:hover .package-img-container img {
+            transform: scale(1.05);
+        }
+
+        .package-tag {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: var(--primary);
+            color: var(--white);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .package-content {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .package-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            font-size: 0.9rem;
+        }
+
+        .package-duration {
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .package-price {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .package-price strong {
+            font-size: 1.25rem;
+            color: var(--primary);
+        }
+
+        .package-content h3 {
+            font-size: 1.35rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .package-content p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .package-features {
+            list-style: none;
+            margin-bottom: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            border-top: 1px solid #f3f4f6;
+            padding-top: 16px;
+        }
+
+        .package-features li {
+            font-size: 0.9rem;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .package-features li span {
+            color: #10b981;
+            font-weight: bold;
+        }
+
+        .book-link {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background: var(--accent);
+            color: var(--primary-dark);
+            text-decoration: none;
+            padding: 12px;
+            border-radius: var(--radius-sm);
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .book-link:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .pricing-note {
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* National Parks / Where We Go Section */
+        .parks-section {
+            background: #f3f4f6;
+            padding: 80px 20px;
+            border-radius: var(--radius-lg);
+            margin-bottom: 60px;
+        }
+
+        .parks-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .park-card {
+            background: var(--white);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .park-img {
+            position: relative;
+            padding-top: 75%;
+            background: #e5e7eb;
+        }
+
+        .park-img img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .park-info {
+            padding: 16px;
+            text-align: center;
+        }
+
+        .park-info h4 {
+            font-size: 1.1rem;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .park-info p {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        /* Why Us Section */
+        .why-us-section {
+            padding: 40px 0 60px;
+        }
+
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            align-items: center;
+        }
+
+        .why-us-content h2 {
+            font-size: 2.25rem;
+            color: var(--primary);
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .why-us-content p {
+            color: var(--text-light);
+            margin-bottom: 30px;
+            font-size: 1.05rem;
+        }
+
+        .why-us-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .why-us-item {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .why-us-num {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--accent);
+        }
+
+        .why-us-item h4 {
+            font-size: 1.05rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .why-us-item p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            line-height: 1.4;
+            margin: 0;
+        }
+
+        /* Interactive Dashboard Links Container */
+        .dashboard-section {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            border-radius: var(--radius-lg);
+            padding: 50px 40px;
+            color: var(--white);
+            text-align: center;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .dashboard-section h3 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .dashboard-section p {
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            font-size: 1rem;
+        }
+
+        .dashboard-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .dash-btn {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: var(--white);
+            padding: 16px 28px;
+            border-radius: var(--radius-md);
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: var(--transition);
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+
+        .dash-btn:hover {
+            background: var(--white);
+            color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        /* Modals Overlays (Popup System) */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(18, 36, 18, 0.6);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            padding: 20px;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .modal-container {
+            background: var(--white);
+            border-radius: var(--radius-md);
+            max-width: 650px;
+            width: 100%;
+            max-height: 85vh;
+            overflow-y: auto;
+            position: relative;
+            box-shadow: var(--shadow-lg);
+            transform: scale(0.95);
+            transition: transform 0.3s ease;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .modal-overlay.active .modal-container {
+            transform: scale(1);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: #f3f4f6;
+            border: none;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--text-light);
+            font-size: 1.1rem;
+            transition: var(--transition);
+            z-index: 10;
+        }
+
+        .modal-close:hover {
+            background: #e5e7eb;
+            color: var(--text-dark);
+        }
+
+        .modal-body {
+            padding: 32px;
+        }
+
+        .modal-body h3 {
+            font-size: 1.6rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-weight: 800;
+            border-bottom: 2px solid #f3f4f6;
+            padding-bottom: 12px;
+        }
+
+        /* FAQ Content Styles */
+        .faq-item {
+            margin-bottom: 20px;
+            background: #f9fafb;
+            padding: 16px;
+            border-radius: var(--radius-sm);
+            border-left: 4px solid var(--accent);
+        }
+
+        .faq-item h4 {
+            font-size: 1.05rem;
+            color: var(--primary);
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .faq-item p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        /* Reviews Content Styles */
+        .testimonial-item {
+            margin-bottom: 24px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #e5e7eb;
+        }
+
+        .testimonial-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+            position: relative;
+        }
+
+        .testimonial-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .avatar-initials {
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .author-info h5 {
+            font-size: 0.95rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .author-info p {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        /* Form Content Styles */
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 6px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid #d1d5db;
+            border-radius: var(--radius-sm);
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            transition: var(--transition);
+            background-color: #fff;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(30, 58, 30, 0.1);
+        }
+
+        select.form-control {
+            height: 42px;
+        }
+
+        .form-submit-btn {
+            width: 100%;
+            background-color: #25D366;
+            color: var(--white);
+            border: none;
+            padding: 14px;
+            border-radius: var(--radius-sm);
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: var(--transition);
+            box-shadow: 0 4px 6px rgba(37, 211, 102, 0.15);
+            margin-top: 10px;
+        }
+
+        .form-submit-btn:hover {
+            background-color: #20ba56;
+            transform: translateY(-1px);
+            box-shadow: 0 6px 12px rgba(37, 211, 102, 0.25);
+        }
+
+        /* Footer Section */
+        footer {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 60px 20px 30px;
+            border-top: 4px solid var(--accent);
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto 40px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .footer-col h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-col h4 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+            opacity: 0.9;
+        }
+
+        .footer-contact-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-contact-list li {
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            opacity: 0.85;
+        }
+
+        .footer-col p {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            line-height: 1.5;
+        }
+
+        .copyright-block {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+
+        /* 📱 RESPONSIVE MOBILE OPTIMIZATIONS CODE BREAKPOINTS */
+        @media (max-width: 1024px) {
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+                margin-top: -20px;
+            }
+            .packages-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+            .parks-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            /* Mobile Navigation Overhaul */
+            .menu-toggle {
+                display: flex;
+            }
+
+            .main-navigation {
+                position: fixed;
+                top: 60px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 60px);
+                background: var(--white);
+                flex-direction: column;
+                justify-content: flex-start;
+                align-items: stretch;
+                padding: 40px 24px;
+                gap: 30px;
+                transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+                box-shadow: 0 15px 20px rgba(0,0,0,0.05);
+                overflow-y: auto;
+            }
+
+            .main-navigation.open {
+                left: 0;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 20px;
+                width: 100%;
+            }
+
+            .nav-links a {
+                font-size: 1.15rem;
+                color: var(--text-dark);
+                display: block;
+                padding: 10px 0;
+                border-bottom: 1px solid #f3f4f6;
+            }
+
+            .nav-whatsapp {
+                justify-content: center;
+                margin-top: 10px;
+                padding: 14px;
+                font-size: 1rem;
+            }
+
+            /* Header Toggle Animations */
+            .menu-toggle.open span:nth-child(1) {
+                transform: translateY(7.5px) rotate(45deg);
+            }
+            .menu-toggle.open span:nth-child(2) {
+                opacity: 0;
+            }
+            .menu-toggle.open span:nth-child(3) {
+                transform: translateY(-7.5px) rotate(-45deg);
+            }
+
+            /* Hero Text Adjustments */
+            .hero {
+                padding: 60px 16px 80px;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero p {
+                font-size: 1rem;
+                margin-bottom: 25px;
+            }
+            .hero-btns {
+                flex-direction: column;
+                width: 100%;
+                max-width: 320px;
+                margin: 0 auto;
+            }
+            .btn {
+                width: 100%;
+            }
+
+            /* Elements collapse to single columns */
+            .features-grid {
+                grid-template-columns: 1fr;
+                margin-top: -30px;
+                gap: 16px;
+                padding: 0 16px;
+            }
+            .feature-card {
+                padding: 20px;
+            }
+
+            .container {
+                padding: 40px 16px 60px;
+            }
+            .section-header {
+                margin-bottom: 32px;
+            }
+            .section-header h2 {
+                font-size: 1.75rem;
+            }
+
+            .packages-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            .package-content {
+                padding: 20px;
+            }
+
+            .why-us-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .why-us-content h2 {
+                font-size: 1.75rem;
+            }
+            .why-us-list {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .parks-section {
+                padding: 40px 16px;
+            }
+            .parks-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .dashboard-section {
+                padding: 35px 20px;
+            }
+            .dashboard-section h3 {
+                font-size: 1.4rem;
+            }
+            .dash-btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .modal-body {
+                padding: 20px;
+            }
+            .modal-container {
+                max-height: 90vh;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            .copyright-block {
+                flex-direction: column;
+                gap: 12px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation Layout -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="brand-logo">
+                <span class="logo-icon">🦣</span>
+                <span class="logo-text">Didi Tours and Travel</span>
+            </a>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-navigation" id="mainNav">
+                <ul class="nav-links">
+                    <li><a href="#packages">Safari Packages</a></li>
+                    <li><a href="#why-us">Why Choose Us</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                </ul>
+                <a href="https://wa.me/256706140893" class="nav-whatsapp" target="_blank">
+                    <span>💬</span> Chat on WhatsApp
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Content Board Layout -->
+    <section class="hero">
+        <div class="hero-badge">Kampala Based • Tailor-Made Uganda Safaris</div>
+        <h1>Gorillas, Chimps & the Big Five: Explore the <span>Pearl of Africa</span></h1>
+        <p>Experience unforgettable private wildlife safaris across Uganda's misty rainforests, roaring waterfalls, and golden savannahs with certified local guides.</p>
+        <div class="hero-btns">
+            <a href="#packages" class="btn btn-primary">Explore Safari Packages</a>
+            <button class="btn btn-secondary" onclick="openModal('quoteModal')">Request a Free Quote</button>
+        </div>
+    </section>
+
+    <!-- Core Features Badges Matrix -->
+    <section class="features-grid">
+        <div class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h4>Official UWA Permits</h4>
+            <p>Secured early with zero stress upon booking confirmation.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🛞</div>
+            <h4>Private 4x4 Cruisers</h4>
+            <p>Custom customized extended fleet with panoramic pop-up roofs.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">⛺</div>
+            <h4>Vetted Eco-Lodges</h4>
+            <p>Handpicked boutique environments built for premium comfort.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">📞</div>
+            <h4>24/7 Local Support</h4>
+            <p>Dedicated dispatch operator team based locally in Kampala.</p>
+        </div>
+    </section>
+
+    <!-- Main Container Content Flow -->
+    <main class="container">
+        
+        <!-- Packages Catalog Display Frame -->
+        <section id="packages">
+            <div class="section-header">
+                <h2>Our Bestselling Safari Experiences</h2>
+                <p>Every itinerary can be customized to match your travel dates, group size, and preferred lodge comfort level.</p>
+            </div>
+
+            <div class="packages-grid">
+                <!-- Package Entry 1 -->
+                <div class="package-card">
+                    <div class="package-img-container">
+                        <span class="package-tag">Most Popular</span>
+                        <img src="https://images.unsplash.com/photo-1581252789066-5110779bda1b?q=80&w=435&auto=format&fit=crop" alt="Mountain Gorilla">
+                    </div>
+                    <div class="package-content">
+                        <div class="package-meta">
+                            <span class="package-duration">3 Days / 2 Nights</span>
+                            <span class="package-price">From <strong>$1,350</strong></span>
+                        </div>
+                        <h3>Mountain Gorilla Trekking in Bwindi</h3>
+                        <p>Journey into Bwindi Impenetrable Forest for a life-changing encounter. Spend a magical hour observing wild mountain gorilla families alongside certified UWA rangers.</p>
+                        <ul class="package-features">
+                            <li><span>✓</span> Official $800 Bwindi Gorilla Permit Included</li>
+                            <li><span>✓</span> Private 4x4 Land Cruiser & English Guide</li>
+                            <li><span>✓</span> 2 Nights Full-Board Forest Lodge Stay</li>
+                        </ul>
+                        <a href="https://wa.me/256706140893?text=Hi%20Didi%20Tours,%20I%20am%20interested%20in%20the%203-Day%20Mountain%20Gorilla%20Trekking%20in%20Bwindi." class="book-link" target="_blank">Book or Customize →</a>
+                    </div>
+                </div>
+
+                <!-- Package Entry 2 -->
+                <div class="package-card">
+                    <div class="package-img-container">
+                        <span class="package-tag">Savannah & River</span>
+                        <img src="https://media.istockphoto.com/id/1161041529/photo/famous-murchison-falls-at-nile-river-uganda.webp?a=1&b=1&s=612x612&w=0&k=20&c=TGWneP8zBFvHEzQZoHqnLd669yPR06kPA55MiV_TYxA=" alt="Murchison Falls">
+                    </div>
+                    <div class="package-content">
+                        <div class="package-meta">
+                            <span class="package-duration">3 Days / 2 Nights</span>
+                            <span class="package-price">From <strong>$680</strong></span>
+                        </div>
+                        <h3>Big Five Game Drives & Nile Boat Safaris</h3>
+                        <p>Spot lions, elephants, leopards, buffaloes, and rhinos across Murchison Falls National Park, paired with a scenic boat cruise along the Victoria Nile.</p>
+                        <ul class="package-features">
+                            <li><span>✓</span> Ziwa Rhino Sanctuary On-Foot Tracking</li>
+                            <li><span>✓</span> Morning Savannah Game Drive & Nile Cruise</li>
+                            <li><span>✓</span> 2 Nights Full-Board Safari Lodge Stay</li>
+                        </ul>
+                        <a href="https://wa.me/256706140893?text=Hi%20Didi%20Tours,%20I%20am%20interested%20in%20the%203-Day%20Big%20Five%20Game%20Drives%20%26%20Nile%20Boat%20Safaris." class="book-link" target="_blank">Book or Customize →</a>
+                    </div>
+                </div>
+
+                <!-- Package Entry 3 -->
+                <div class="package-card">
+                    <div class="package-img-container">
+                        <span class="package-tag">Primate Capital</span>
+                        <img src="https://images.unsplash.com/photo-1742328114654-1d0f86a73bdf?w=500&auto=format&fit=crop" alt="Chimpanzee">
+                    </div>
+                    <div class="package-content">
+                        <div class="package-meta">
+                            <span class="package-duration">3 Days / 2 Nights</span>
+                            <span class="package-price">From <strong>$740</strong></span>
+                        </div>
+                        <h3>Chimpanzee Tracking in Kibale Forest</h3>
+                        <p>Walk beneath the towering rainforest canopy of Kibale National Park to watch playful, habituated chimpanzee troops swing through the trees and interact in the wild.</p>
+                        <ul class="package-features">
+                            <li><span>✓</span> Official $250 Kibale Chimpanzee Permit</li>
+                            <li><span>✓</span> Bigodi Wetland Sanctuary Guided Walk</li>
+                            <li><span>✓</span> 2 Nights Full-Board Rainforest Lodge Stay</li>
+                        </ul>
+                        <a href="https://wa.me/256706140893?text=Hi%20Didi%20Tours,%20I%20am%20interested%20in%20the%203-Day%20Chimpanzee%20Tracking%20in%20Kibale%20Forest." class="book-link" target="_blank">Book or Customize →</a>
+                    </div>
+                </div>
+
+                <!-- Package Entry 4 -->
+                <div class="package-card">
+                    <div class="package-img-container">
+                        <span class="package-tag">Wildlife Circuit</span>
+                        <img src="https://media.istockphoto.com/id/2281849084/photo/a-bloat-of-hippos-in-the-river-flowing-through-kyambura-gorge-in-queen-elizabeth-national.jpg?s=1024x1024&w=is&k=20&c=arfKUzhbVihl8fjK_7LjyT3SOlmMLKaZDKbxcbg80EU=" alt="Queen Elizabeth Safari">
+                    </div>
+                    <div class="package-content">
+                        <div class="package-meta">
+                            <span class="package-duration">5 Days / 4 Nights</span>
+                            <span class="package-price">From <strong>$1,850</strong></span>
+                        </div>
+                        <h3>Queen Elizabeth & Bwindi Gorilla Combination</h3>
+                        <p>The ultimate Uganda classic. Track tree-climbing lions in Ishasha, explore the lively boat channel of Kazinga, and head south for an unforgettable mountain gorilla encounter.</p>
+                        <ul class="package-features">
+                            <li><span>✓</span> Official Gorilla Trekking Permit Included</li>
+                            <li><span>✓</span> Tree-Climbing Lion Drive & Boat Safari</li>
+                            <li><span>✓</span> 4 Nights Full-Board Luxury Eco-Camps</li>
+                        </ul>
+                        <a href="https://wa.me/256706140893?text=Hi%20Didi%20Tours,%20I%20am%20interested%20in%20the%205-Day%20Queen%20Elizabeth%20%26%20Bwindi%20Gorilla%20Combination." class="book-link" target="_blank">Book or Customize →</a>
+                    </div>
+                </div>
+            </div>
+
+            <p class="pricing-note">* Starting rates are per person based on 2 travelers sharing mid-range accommodation. Solo, group, budget, and luxury quotes available upon request.</p>
+        </section>
+
+        <!-- Brand Value Proposition Layout Row -->
+        <section id="why-us" class="why-us-section">
+            <div class="why-us-grid">
+                <div>
+                    <h2>Local Expertise With Transparent Pricing</h2>
+                    <p>Official Uganda Wildlife Authority permits sell out months ahead. We handle every permit, lodge booking, and transfer upfront with zero hidden markups.</p>
+                </div>
+                <div class="why-us-list">
+                    <div class="why-us-item">
+                        <div class="why-us-num">01</div>
+                        <h4>Early Permit Reservation</h4>
+                        <p>We lock in your Bwindi gorilla and Kibale chimp permits immediately upon booking.</p>
+                    </div>
+                    <div class="why-us-item">
+                        <div class="why-us-num">02</div>
+                        <h4>Custom 4x4 Fleet</h4>
+                        <p>Extended Land Cruisers with pop-up roofs, charging ports, and window seats for everyone.</p>
+                    </div>
+                    <div class="why-us-item">
+                        <div class="why-us-num">03</div>
+                        <h4>Handpicked Lodges</h4>
+                        <p>From boutique eco-camps to luxury safari lodges vetted for safety and hospitality.</p>
+                    </div>
+                    <div class="why-us-item">
+                        <div class="why-us-num">04</div>
+                        <h4>Entebbe VIP Transfers</h4>
+                        <p>Seamless airport meet-and-greet pickups and drop-offs timed to your flight schedule.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- National Geographic Grid Section -->
+        <section id="destinations" class="parks-section">
+            <div class="section-header">
+                <h2>Iconic Uganda Safari Parks</h2>
+                <p>Combine two or more national parks into one seamless overland or fly-in safari circuit.</p>
+            </div>
+            
+            <div class="parks-grid">
+                <div class="park-card">
+                    <div class="park-img"><img src="https://images.unsplash.com/photo-1614528767034-70de9fe166e0?w=500&auto=format&fit=crop" alt="Bwindi Forest"></div>
+                    <div class="park-info">
+                        <h4>Bwindi Forest</h4>
+                        <p>UNESCO Mountain Gorilla Sanctuary</p>
+                    </div>
+                </div>
+                <div class="park-card">
+                    <div class="park-img"><img src="https://media.istockphoto.com/id/2304236077/photo/african-elephant-uganda.webp?a=1&b=1&s=612x612&w=0&k=20&c=8WqeQH7wny_mnzJdcQZlwSgEmxKwtKPm7tyFENj75Kw=" alt="Murchison Falls"></div>
+                    <div class="park-info">
+                        <h4>Murchison Falls</h4>
+                        <p>World's Most Powerful Waterfall & Big Five</p>
+                    </div>
+                </div>
+                <div class="park-card">
+                    <div class="park-img"><img src="https://media.istockphoto.com/id/2281849084/photo/a-bloat-of-hippos-in-the-river-flowing-through-kyambura-gorge-in-queen-elizabeth-national.jpg?s=1024x1024&w=is&k=20&c=arfKUzhbVihl8fjK_7LjyT3SOlmMLKaZDKbxcbg80EU=" alt="Queen Elizabeth"></div>
+                    <div class="park-info">
+                        <h4>Queen Elizabeth</h4>
+                        <p>Tree-Climbing Lions & Kazinga Channel</p>
+                    </div>
+                </div>
+                <div class="park-card">
+                    <div class="park-img"><img src="https://media.istockphoto.com/id/2265705832/photo/chimpanzee-chimpanzees-pan-troglodytes-primate-great-ape-ape-monkey-wildlife-feeding-eating.webp?a=1&b=1&s=612x612&w=0&k=20&c=ieTDs90dbd6f-kCK_HnuHwHg_MpkuMLH4siVKfgK3qo=" alt="Kibale Forest"></div>
+                    <div class="park-info">
+                        <h4>Kibale Forest</h4>
+                        <p>1,500+ Wild Chimpanzees & Crater Lakes</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hidden Resources Dashboard Frame Area -->
+        <section class="dashboard-section">
+            <h3>Planning Resources & Reviews</h3>
+            <p>Access our transparent pricing framework tool parameters, guest diaries, and comprehensive season guides instantly via the interactive link modules below.</p>
+            <div class="dashboard-links">
+                <button class="dash-btn" onclick="openModal('faqModal')">💡 View FAQs</button>
+                <button class="dash-btn" onclick="openModal('reviewsModal')">⭐ Guest Testimonials</button>
+                <button class="dash-btn" onclick="openModal('quoteModal')">📝 Request Custom Quote</button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FAQ Modal Popup Panel Layout -->
+    <div class="modal-overlay" id="faqModal">
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeModal('faqModal')">&times;</button>
+            <div class="modal-body">
+                <h3>Frequently Asked Questions</h3>
+                
+                <div class="faq-item">
+                    <h4>When is the best time to visit Uganda for safari?</h4>
+                    <p>The dry seasons from June to August and December to February are ideal for gorilla trekking and wildlife viewing when paths are dry and game concentrates around waterholes.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>How far in advance should I secure gorilla tracking permits?</h4>
+                    <p>UWA permits are limited and highly competitive. We strongly recommend booking 3 to 6 months prior to your planned arrival date to ensure complete availability.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Are your safari cruisers entirely private?</h4>
+                    <p>Yes, all our multi-day packages feature full private transfers in custom-extended 4x4 vehicles equipped with panoramic pop-up roofs and expert guides.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reviews Modal Popup Panel Layout -->
+    <div class="modal-overlay" id="reviewsModal">
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeModal('reviewsModal')">&times;</button>
+            <div class="modal-body">
+                <h3>What Our Trekkers Say</h3>
+                
+                <div class="testimonial-item">
+                    <p class="testimonial-text">"Trekking the mountain gorillas in Bwindi with Didi Tours was completely seamless. They secured our permits early and our guide was an absolute expert at tracking."</p>
+                    <div class="testimonial-meta">
+                        <div class="avatar-initials">SM</div>
+                        <div class="author-info">
+                            <h5>Sarah Mitchell</h5>
+                            <p>United Kingdom</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-item">
+                    <p class="testimonial-text">"We booked a multi-park safari covering Murchison Falls and Kibale. The custom 4x4 Land Cruiser with the pop-up roof gave us incredible photography angles for the lions!"</p>
+                    <div class="testimonial-meta">
+                        <div class="avatar-initials">DH</div>
+                        <div class="author-info">
+                            <h5>David Holst</h5>
+                            <p>Germany</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-item">
+                    <p class="testimonial-text">"Professional, transparent pricing, and 24/7 responsiveness while we were on the road. Best travel agency team based right in Kampala!"</p>
+                    <div class="testimonial-meta">
+                        <div class="avatar-initials">AL</div>
+                        <div class="author-info">
+                            <h5>Amanda Lewis</h5>
+                            <p>USA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Quote Form Modal Layout -->
+    <div class="modal-overlay" id="quoteModal">
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeModal('quoteModal')">&times;</button>
+            <div class="modal-body">
+                <h3>Request Your Custom Safari Quote</h3>
+                <form id="safariQuoteForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" class="form-control" placeholder="e.g. John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="travelersCount">Number of Travelers</label>
+                        <input type="number" id="travelersCount" class="form-control" min="1" placeholder="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comfortTier">Lodge Comfort Tier</label>
+                        <select id="comfortTier" class="form-control" required>
+                            <option value="Budget / Eco-Camps">Budget / Eco-Camps</option>
+                            <option value="Mid-Range Comfort" selected>Mid-Range Comfort</option>
+                            <option value="Luxury Safari Lodges">Luxury Safari Lodges</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tourPackage">Safari Experience / Tour Package</label>
+                        <select id="tourPackage" class="form-control" required>
+                            <option value="3-Day Mountain Gorilla Trekking in Bwindi">3-Day Mountain Gorilla Trekking in Bwindi</option>
+                            <option value="3-Day Big Five Game Drives & Nile Boat Safaris">3-Day Big Five Game Drives & Nile Boat Safaris</option>
+                            <option value="3-Day Chimpanzee Tracking in Kibale Forest">3-Day Chimpanzee Tracking in Kibale Forest</option>
+                            <option value="5-Day Queen Elizabeth & Bwindi Gorilla Combination">5-Day Queen Elizabeth & Bwindi Gorilla Combination</option>
+                            <option value="Custom Multi-Park Uganda Safari">Custom Multi-Park Uganda Safari</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="travelDates">Preferred Travel Dates</label>
+                        <input type="text" id="travelDates" class="form-control" placeholder="e.g. Next Month / Specific Dates" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Approx. Budget per person (USD)</label>
+                        <input type="text" id="budget" class="form-control" placeholder="e.g. $1500" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="specialNotes">Special Requirements & Dietary Notes</label>
+                        <textarea id="specialNotes" class="form-control" rows="3" placeholder="Any special needs..."></textarea>
+                    </div>
+
+                    <button type="submit" class="form-submit-btn">
+                        Send Safari Inquiry via WhatsApp →
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Site Footer Section Layout -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3><span>🦣</span> Didi Tours and Travel</h3>
+                <p>Speak directly with our local travel planners in Uganda for fast answers on permit availability and seasonal rates.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Connect Instantly</h4>
+                <ul class="footer-contact-list">
+                    <li><span>💬</span> +256 706 140 893</li>
+                    <li><span>✉</span> info@diditoursandtravel.com</li>
+                    <li><span>📍</span> Kampala, Uganda</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Head Office</h4>
+                <p>Kampala, Uganda<br>Private Tailor-Made Circuit Specialists</p>
+            </div>
+        </div>
+        <div class="copyright-block">
+            <span>© 2026 Didi Tours and Travel. All rights reserved.</span>
+            <span>Pearl of Africa Safaris</span>
+        </div>
+    </footer>
+
+    <!-- Interactive Navigation and Overlay Controls -->
+    <script>
+        // Mobile Navigation Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('open');
+            mainNav.classList.toggle('open');
+        });
+
+        // Close mobile menu when link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('open');
+                mainNav.classList.remove('open');
+            });
+        });
+
+        // Modal Open/Close Controls
+        function openModal(id) {
+            document.getElementById(id).classList.add('active');
+            document.body.style.overflow = 'hidden'; // Prevent background scrolling
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when overlay area is clicked
+        window.addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal-overlay')) {
+                e.target.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Custom Live WhatsApp Form Router
+        document.getElementById('safariQuoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('fullName').value;
+            const travelers = document.getElementById('travelersCount').value;
+            const tier = document.getElementById('comfortTier').value;
+            const pkg = document.getElementById('tourPackage').value;
+            const dates = document.getElementById('travelDates').value;
+            const budget = document.getElementById('budget').value;
+            const notes = document.getElementById('specialNotes').value || 'None';
+
+            const message = `*New Safari Inquiry - Didi Tours*%0A%0A` +
+                            `*Name:* ${encodeURIComponent(name)}%0A` +
+                            `*Travelers:* ${encodeURIComponent(travelers)}%0A` +
+                            `*Comfort Tier:* ${encodeURIComponent(tier)}%0A` +
+                            `*Package:* ${encodeURIComponent(pkg)}%0A` +
+                            `*Dates:* ${encodeURIComponent(dates)}%0A` +
+                            `*Budget per Person:* ${encodeURIComponent(budget)}%0A` +
+                            `*Special Notes:* ${encodeURIComponent(notes)}`;
+
+            window.open(`https://wa.me/256706140893?text=${message}`, '_blank');
+        });
+    </script>
+</body>
+</html>
